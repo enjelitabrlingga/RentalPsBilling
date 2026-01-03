@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "919355819330",
+    "firebase_url": "https://projectpmob9-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "projectpmob9",
+    "storage_bucket": "projectpmob9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919355819330:android:ee816b206a7663e97774db",
+        "android_client_info": {
+          "package_name": "com.example.rentalpsbilling"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRVYZ5GkmZ951IaIm6rTauB3jcJQGyTlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

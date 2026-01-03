@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/bg_elite_premium">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RENTAL PS BILLING"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.15"
+        android:textColor="#E5E7EB"
+        android:layout_marginBottom="48dp"/>
+
+    <Button
+        android:id="@+id/btnCekPS"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="📋  CEK PS"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="#E5E7EB"
+        android:background="@drawable/bg_button_premium"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnTambahPS"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="➕  TAMBAH PS"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="#E5E7EB"
+        android:background="@drawable/bg_button_premium"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnMaps"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🗺️  LOKASI RENTAL"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="#E5E7EB"
+        android:background="@drawable/bg_button_premium"/>
+
+</LinearLayout>
